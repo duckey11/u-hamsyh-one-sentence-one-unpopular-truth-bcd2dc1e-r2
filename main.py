@@ -1,6 +1,6 @@
 import os
 
-SENTENCE = "You reply in seconds to the one you fear losing and in days to the one you know won't leave."
+SENTENCE = "You reply in seconds to the one you fear losing and in weeks to the one you know won't leave."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
